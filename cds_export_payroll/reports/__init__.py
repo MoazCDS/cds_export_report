@@ -1,0 +1,1 @@
+from . import payslips_report_xlsx
